@@ -59,7 +59,7 @@ A Rule can have a few possible representations.
 **Caveat:** Some constants are reserved and cannot be used as predicates. `rule` is one such constant.
 
 ### Function Definition
-A Function Definition is represented as an array where the first element is the string `'definition'`, the second element is the head of the definition, and the subsequent elements are the subgoals of the definition.
+A Function Definition is represented as a three-element array where the first element is the string `'definition'`, the second element is the head of the definition, and the third elements is the body of the definition (i.e. a single atom).
 
 **Example:** The function definition `tail(X!L) := L` is represented as the array `['definition', ['tail', 'X', 'L'], 'L']`.
 
