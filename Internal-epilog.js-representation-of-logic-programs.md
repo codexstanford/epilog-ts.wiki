@@ -16,34 +16,45 @@ The internal epilog.js representation of the first Epilog expression in the inpu
 #### Constant
 A constant is represented as a string. Symbols, constructors, and predicates are all constants.
 
-e.g. The predicate `p` is represented as the string `'p'`.
+**Example:** The predicate `p` is represented as the string `'p'`.
 
 #### Term 
 Terms can be symbols, variables, or [Compound Terms](####Compound-Term).
 Symbols and variables are represented as strings.
 
-e.g. The variable `X` is represented as the string `'X'`.
+**Example:** The variable `X` is represented as the string `'X'`.
 
-####Compound Term
+#### Compound Term
 Compound Terms are represented as arrays, where the first element is the constructor and the subsequent elements are the arguments.
 
-e.g. The compound term `f(a, g(b))` is represented as the array `['f', 'a', ['g', 'b']]`.
+**Example:** The compound term `f(a, g(b))` is represented as the array `['f', 'a', ['g', 'b']]`.
 
 
-####Atom
+#### Atom
 Atoms are represented as arrays, where the first element is the predicate and the subsequent elements are the arguments.
 
-e.g. The atom `p(X, a)` is represented as the array `['p', 'X', 'a']`
+**Example:** The atom `p(X, a)` is represented as the array `['p', 'X', 'a']`
 
-####Literal
+#### Literal
 Literals can be [Atoms](####Atom) or negated atoms. 
 
 A negated atom is represented as a two-element array where the first element is the string `'not'` and the second element is an atom.
 
-e.g. The negated atom `~p(X, a)` is represented as the array `['not', ['p', 'X', 'a']]`
+**Example:** The negated atom `~p(X, a)` is represented as the array `['not', ['p', 'X', 'a']]`
 
-####Rule
+#### Rule
+Rules have a few possible representations.
+1. A rule for a boolean predicate without a body and no parentheses in the head is represented as a string.
+2. A rule without a body and with parentheses in the head is represented as an array where the first argument is the predicate and the subsequent elements are the arguments.
+3. A rule with a body is represented as an array where the first element is the string `'rule'`, the second element is the head of the rule, and the subsequent elements are the subgoals of the rule.
 
-####Definition
+**Example 1:** The rule `always_true` is represented as the string `'always_true'`.
 
-####Operation
+**Example 2a:** The rule `p(a)` is represented as the array `['p', 'a']`.
+**Example 2b:** The rule `p()` is represented as the array `['p']`.
+
+**Example 3:** The rule `q(X) :- p(X)` is represented as the array`['rule', ['q', 'X'], ['p', 'X']]`.
+
+#### Definition
+
+#### Operation
