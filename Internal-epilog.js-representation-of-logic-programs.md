@@ -56,7 +56,7 @@ A Rule can have a few possible representations.
 
 **Example 3:** The rule `q(X) :- p(X)` is represented as the array`['rule', ['q', 'X'], ['p', 'X']]`.
 
-**Caveat:** We assume `rule` is not used as a predicate constant.
+**Caveat:** Some constants are reserved and cannot be used as predicates. `rule` is one such constant.
 
 ### Function Definition
 A Function Definition is represented as an array where the first element is the string `'definition'`, the second element is the head of the definition, and the subsequent elements are the subgoals of the definition.
@@ -76,8 +76,7 @@ It is always represented as a three-element array where the first element is the
     * If there is only one condition, then it is represented as itself.
     * If there are multiple conditions, then they are represented as an array where the first element is the string `'and'` and the subsequent elements are the conditions.
 
-**Example 1:** The operation `a :: c` is represented as the array `['handler', 
-'a', 'c']`.
+**Example 1:** The operation `a :: c` is represented as the array `['handler', 'a', 'c']`.
 
 **Example 2:** The operation `a :: c & ~d` is represented as the array `['handler', 'a', ['and', 'c', ['not', 'd']]`.
 
