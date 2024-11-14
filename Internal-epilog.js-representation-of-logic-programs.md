@@ -4,7 +4,7 @@ This page contains a specification of the internal Epilog representation of its 
 
 The epilog.js functions [read](http://epilog.stanford.edu/documentation/epilogjs/readdata.php) and [readdata](http://epilog.stanford.edu/documentation/epilogjs/readdata.php) parse strings and return objects in the interpreter's internal representation for Epilog expression.
 
-Epilog expressions can be [Constants](###Constant), [Terms](###Term), [Atoms](###Atom), [Literals](###Literal), [Rules](###Rule), [Function Definitions](###Function-Definition), or [Operations](###Operation).
+Epilog expressions can be [Constants](#Constant), [Terms](#Term), [Atoms](#Atom), [Literals](#Literal), [Rules](#Rule), [Function Definitions](#Function-Definition), or [Operations](#Operation).
 
 ### readdata Output
 An array with 0 or more elements. Each element is the internal representation of an Epilog expression. If the input is not a syntactically valid string of Epilog expressions, returns the empty array.
@@ -19,7 +19,7 @@ A constant is represented as a string. Symbols, constructors, predicates, and op
 **Example:** The predicate `p` is represented as the string `'p'`.
 
 ### Term 
-A Term can be symbol, variable, or [Compound Term](###Compound-Term).
+A Term can be symbol, variable, or [Compound Term](#Compound-Term).
 Symbols and variables are represented as strings.
 
 **Example:** The variable `X` is represented as the string `'X'`.
@@ -36,7 +36,7 @@ An atom is represented as an array, where the first element is the predicate and
 **Example:** The atom `p(X, a)` is represented as the array `['p', 'X', 'a']`
 
 ### Literal
-Literals can be [Atoms](###Atom) or negated atoms. 
+Literals can be [Atoms](#Atom) or negated atoms. 
 
 A negated atom is represented as a two-element array where the first element is the string `'not'` and the second element is an atom.
 
