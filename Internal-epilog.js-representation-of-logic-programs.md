@@ -33,14 +33,14 @@ A Compound Terms is represented as an array, where the first element is the cons
 ### Atom
 An atom is represented as an array, where the first element is the predicate and the subsequent elements are the arguments.
 
-**Example:** The atom `p(X, a)` is represented as the array `['p', 'X', 'a']`
+**Example:** The atom `p(X, a)` is represented as the array `['p', 'X', 'a']`.
 
 ### Literal
 Literals can be [Atoms](#Atom) or negated atoms. 
 
 A negated atom is represented as a two-element array where the first element is the string `'not'` and the second element is an atom.
 
-**Example:** The negated atom `~p(X, a)` is represented as the array `['not', ['p', 'X', 'a']]`
+**Example:** The negated atom `~p(X, a)` is represented as the array `['not', ['p', 'X', 'a']]`.
 
 ### Rule
 A Rule can have a few possible representations.
