@@ -1,4 +1,4 @@
-# epilog.js Expression Internal Representation Specification
+# epilog.js Internal Representation Specification
 
 This page contains a specification of the internal Epilog representation of its expressions/language constructs.
 
