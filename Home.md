@@ -11,4 +11,4 @@ Epilog was developed at Stanford University, and is taught in its [Logic Program
 The primary IDE for Epilog is the browser-based [Sierra](http://epilog.stanford.edu/sierra/sierra.html), also maintained by Prof. Michael Genesereth.
 
 ## What can you find in this wiki?
-* The internal epilog.js representation of rules and data. Since epilog-ts is based on epilog.js, epilog-ts needs to parse the internal epilog.js representation of rules and data in order to convert it into the land of types. 
+* The [internal epilog.js representation of rules and data](https://github.com/codexstanford/epilog-ts/wiki/Internal-epilog.js-representation-of-logic-programs). Since epilog-ts is based on epilog.js, epilog-ts needs to parse the internal epilog.js representation of rules and data in order to convert it into the land of types. 
